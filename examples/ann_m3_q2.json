@@ -1,0 +1,19 @@
+{
+  "annotation_id": "offline-ann-m3-q2-11d04e",
+  "format": "rp-offline-annotation/1",
+  "manuscript_id": "M3",
+  "page": {
+    "image_code": "img_4e99145c13a2f9f0",
+    "ordinal": 2,
+    "label": "第二页",
+    "edition_version": "v1"
+  },
+  "shape": {
+    "kind": "point",
+    "x": 0.52,
+    "y": 0.44
+  },
+  "text": "公共批注示例：新版页序发布后请按新定位同步引用。",
+  "author_label": "研究员丙",
+  "created_at": "2026-09-03T09:20:00Z"
+}

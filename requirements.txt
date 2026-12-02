@@ -1,0 +1,4 @@
+# 本项目仅使用 Python 3.11 标准库（sqlite3 / http.server / json / unittest 等），
+# 没有第三方运行时依赖。测试同样基于标准库 unittest。
+#
+# 要求：Python >= 3.10（开发验证环境为 Python 3.11.2 + SQLite 3.40）。

@@ -1,0 +1,21 @@
+{
+  "annotation_id": "offline-ann-page3-7f3a9c21",
+  "format": "rp-offline-annotation/1",
+  "manuscript_id": "M1",
+  "page": {
+    "image_code": "img_8b2c525f6e8552f2",
+    "ordinal": 3,
+    "label": "第三页",
+    "edition_version": "v1"
+  },
+  "shape": {
+    "kind": "rect",
+    "x": 0.18,
+    "y": 0.31,
+    "w": 0.42,
+    "h": 0.06
+  },
+  "text": "此处异文需对照保全原页复核；离线环境中所作批注。",
+  "author_label": "研究员离线批注包",
+  "created_at": "2026-09-18T08:12:00Z"
+}
